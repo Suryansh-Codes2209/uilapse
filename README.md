@@ -122,4 +122,4 @@ The test builds a throwaway repo whose history goes from a single HTML file to a
 
 ## License
 
-MIT
+MIT © [Suryansh Chaudhary](https://suryansh.work). More tools I build: [suryansh.work/projects](https://suryansh.work/projects).
